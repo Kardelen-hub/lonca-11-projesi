@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Nota Müzik Kursu - çocuklar ve yetişkinler için müzik eğitimleri.">
   <title>Nota Müzik Kursu | Müziğe İlk Adımın</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,8 +19,7 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
     <nav class="nav" id="mainNav" aria-label="Ana menü">
       <a href="#hakkimizda">Hakkımızda</a>
-      <a href="#egitimler">Çocuk Eğitimleri</a>
-      <a href="#veliler">Veliler için</a>
+      <a href="#egitimler">Çocuklar &amp; Veliler</a>
       <a href="#ogretmenler">Öğretmenler</a>
       <a href="#ucretler">Ücretler</a>
       <a class="nav-cta" href="#kayit">Kayıt ol</a>
@@ -43,7 +42,6 @@
         <div class="sun-disc"></div>
         <div class="music-card card-one"><span>♫</span><small>RİTİM</small></div>
         <div class="music-card card-two"><span>♪</span><small>MELODİ</small></div>
-        <div class="music-staff">♪ &nbsp; ♫ &nbsp; ♪</div>
         <div class="hero-caption">Her nota<br>bir başlangıç.</div>
       </div>
     </section>
@@ -60,15 +58,16 @@
       </div>
     </section>
 
-       <section class="courses section" id="egitimler">
+ 
+    <section class="courses section" id="egitimler">
       <div class="section-top">
         <div>
           <p class="eyebrow">PROGRAM VE BİLGİLENDİRME</p>
           <h2>Size özel içerikleri keşfedin.</h2>
         </div>
         <div class="tab-buttons" role="tablist" aria-label="Hedef kitle seçimi">
-          <button class="tab-btn active" role="tab" aria-selected="true" data-target="tab-cocuklar">Çocuklar İçin (7–14 Yaş)</button>
-          <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-veliler">Veliler İçin</button>
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-target="tab-cocuklar">Çocuklar İçin (7–14 Yaş)</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-target="tab-veliler">Veliler İçin</button>
         </div>
       </div>
 
@@ -87,7 +86,6 @@
         <div class="instrument-strip"><span>PİYANO</span><i aria-hidden="true"></i><span>GİTAR</span><i aria-hidden="true"></i><span>BAĞLAMA</span></div>
       </div>
 
-  
       <div class="tab-panel" id="tab-veliler" role="tabpanel">
         <div class="parents">
           <div class="parents-copy">
@@ -104,7 +102,6 @@
       </div>
     </section>
 
-
     <section class="teachers section" id="ogretmenler">
       <div class="section-top">
         <div><p class="eyebrow">EĞİTMEN KADROMUZ</p><h2>Her notada rehberiniz.</h2></div>
@@ -113,7 +110,7 @@
       <div class="teacher-grid">
         <article class="teacher-card">
           <div class="teacher-avatar avatar-piano">
-            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Piyano öğretmeni Zeynep Arıcı">
+            <img src="https://randomuser.me" alt="Piyano öğretmeni Zeynep Arıcı">
           </div>
           <div>
             <span class="teacher-instrument">PİYANO</span>
@@ -124,7 +121,7 @@
 
         <article class="teacher-card">
           <div class="teacher-avatar avatar-guitar">
-            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Gitar öğretmeni Can Polat">
+            <img src="https://randomuser.me" alt="Gitar öğretmeni Can Polat">
           </div>
           <div>
             <span class="teacher-instrument">GİTAR</span>
@@ -135,7 +132,7 @@
 
         <article class="teacher-card">
           <div class="teacher-avatar avatar-baglama">
-            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Bağlama öğretmeni Hasan Er">
+            <img src="https://randomuser.me" alt="Bağlama öğretmeni Hasan Er">
           </div>
           <div>
             <span class="teacher-instrument">BAĞLAMA</span>
@@ -188,5 +185,3 @@
     <small>© 2026 Nota Müzik Kursu · Öğrenci projesi taslağı</small>
   </footer>
   <script src="script.js"></script>
-</body>
-</html>
