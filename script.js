@@ -1,34 +1,34 @@
-// Mobil menü kontrolü
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
+const menuToggle = document.querySelector("#menuToggle");
+const navLinks = document.querySelector("#mainNav");
 
 if (menuToggle && navLinks) {
-    menuToggle.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-    });
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+  });
 }
 
-// Menü bağlantısına tıklanınca mobil menüyü kapat
-document.querySelectorAll(".nav-links a").forEach((link) => {
-    link.addEventListener("click", () => {
-        navLinks?.classList.remove("active");
-    });
+
+document.querySelectorAll("#mainNav a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks?.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+  });
 });
 
-// Kayıt formu kontrolü
-const registrationForm = document.querySelector("#registration-form");
-const formMessage = document.querySelector("#form-message");
+
+const registrationForm = document.querySelector("#registrationForm");
+const formMessage = document.querySelector("#formMessage");
 
 if (registrationForm) {
-    registrationForm.addEventListener("submit", (event) => {
-        event.preventDefault();
+  registrationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
 
-        if (formMessage) {
-            formMessage.textContent =
-                "Başvurunuz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.";
-            formMessage.style.display = "block";
-        }
+    if (formMessage) {
+      formMessage.textContent =
+        "Başvurunuz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.";
+    }
 
-        registrationForm.reset();
-    });
+    registrationForm.reset();
+  });
 }
