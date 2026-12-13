@@ -32,3 +32,23 @@ if (registrationForm) {
     registrationForm.reset();
   });
 }
+
+const tabButtons = document.querySelectorAll(".tab-btn");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    tabPanels.forEach((p) => p.classList.remove("active"));
+
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+    const targetPanel = document.getElementById(btn.dataset.target);
+    if (targetPanel) {
+      targetPanel.classList.add("active");
+    }
+  });
+});
