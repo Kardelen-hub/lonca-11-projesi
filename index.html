@@ -1,187 +1,486 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nota Müzik Kursu - çocuklar ve yetişkinler için müzik eğitimleri.">
-  <title>Nota Müzik Kursu | Müziğe İlk Adımın</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nota Müzik Kursu - Çocuklar için müzik eğitimleri.">
+    <title>Nota Müzik Kursu | Müziğe İlk Adımın</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#anasayfa" aria-label="Nota Müzik Kursu ana sayfa">
-      <span class="brand-mark" aria-hidden="true">♪</span>
-      <span>NOTA <small>MÜZİK KURSU</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
-    <nav class="nav" id="mainNav" aria-label="Ana menü">
-      <a href="#hakkimizda">Hakkımızda</a>
-      <a href="#egitimler">Çocuklar &amp; Veliler</a>
-      <a href="#ogretmenler">Öğretmenler</a>
-      <a href="#ucretler">Ücretler</a>
-      <a class="nav-cta" href="#kayit">Kayıt ol</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="anasayfa">
-      <div class="hero-copy">
-        <p class="eyebrow">HER YAŞTA, HER NOTADA</p>
-        <h1>Müziğin ritmini<br><em>birlikte</em> keşfedelim.</h1>
-        <p class="hero-text">7–14 yaş arası çocukların müzikle tanıştığı, enstrüman becerilerini geliştirdiği keyifli bir öğrenme ortamı.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#kayit">Kursa başvur <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#egitimler">Eğitimleri keşfet</a>
-        </div>
-        <div class="hero-note"><span class="note-dot" aria-hidden="true"></span> Çocuklar ve yetişkinler için müzik eğitimi</div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sun-disc"></div>
-        <div class="music-card card-one"><span>♫</span><small>RİTİM</small></div>
-        <div class="music-card card-two"><span>♪</span><small>MELODİ</small></div>
-        <div class="hero-caption">Her nota<br>bir başlangıç.</div>
-      </div>
-    </section>
+    <!-- ÜST MENÜ -->
+    <header class="site-header">
+        <a class="brand" href="#anasayfa">
+            <span class="brand-mark">♪</span>
+            <span>NOTA <small>MÜZİK KURSU</small></span>
+        </a>
 
-    <section class="intro section" id="hakkimizda">
-      <div class="section-heading">
-        <p class="eyebrow">NOTA'YI TANIYIN</p>
-        <h2>Müziğe yer açın.</h2>
-      </div>
-      <div class="intro-copy">
-        <p>Nota Müzik Kursu; 7–14 yaş arası çocuklara gitar, piyano ve bağlama dersleri sunan bir eğitim ortamıdır.</p>
-        <p>Amacımız, çocukların müziği keşfederken ilgi alanlarını geliştirmelerine ve güvenli, destekleyici bir ortamda öğrenmelerine yardımcı olmaktır.</p>
-        <div class="director"><span class="director-icon" aria-hidden="true">♬</span><span><strong>Zeynep Arıcı</strong><small>Kurs müdürü ve piyano öğretmeni</small></span></div>
-      </div>
-    </section>
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Menüyü aç" aria-expanded="false">☰</button>
 
- 
-    <section class="courses section" id="egitimler">
-      <div class="section-top">
-        <div>
-          <p class="eyebrow">PROGRAM VE BİLGİLENDİRME</p>
-          <h2>Size özel içerikleri keşfedin.</h2>
-        </div>
-        <div class="tab-buttons" role="tablist" aria-label="Hedef kitle seçimi">
-          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-target="tab-cocuklar">Çocuklar İçin (7–14 Yaş)</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-target="tab-veliler">Veliler İçin</button>
-        </div>
-      </div>
+        <nav class="nav" id="mainNav">
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#egitimler">Eğitimler</a>
+            <a href="#ogretmenler">Öğretmenler</a>
+            <a href="#ucretler">Ücretler</a>
+            <a href="#program">Ders Programı</a>
+            <a href="#etkinlikler">Öğrenci Gelişimi</a>
+            <a href="#sss">Sık Sorulanlar</a>
+            <a href="#iletisim">İletişim</a>
+            <a class="nav-cta" href="#kayit">Kayıt ol</a>
+        </nav>
+    </header>
 
-  
-      <div class="tab-panel active" id="tab-cocuklar" role="tabpanel">
-        <div class="course-grid">
-          <article class="course-card kids course-wide">
-            <div class="course-icon" aria-hidden="true">✦</div>
-            <p class="course-tag">7–14 YAŞ</p>
-            <h3>Çocuklar için<br>müzik atölyesi</h3>
-            <p>Renkli, eğlenceli ve keşif odaklı derslerle çocuklar piyano, gitar veya bağlama öğrenebilir.</p>
-            <a href="#kayit">Çocuk programına başvur <span aria-hidden="true">↗</span></a>
-            <div class="course-decoration" aria-hidden="true">♫</div>
-          </article>
-        </div>
-        <div class="instrument-strip"><span>PİYANO</span><i aria-hidden="true"></i><span>GİTAR</span><i aria-hidden="true"></i><span>BAĞLAMA</span></div>
-      </div>
+    <main>
 
-      <div class="tab-panel" id="tab-veliler" role="tabpanel">
-        <div class="parents">
-          <div class="parents-copy">
-            <p class="eyebrow">VELİLERİMİZ İÇİN</p>
-            <h3>Çocuğunuzun müzik yolculuğunda yanınızdayız.</h3>
-            <p>Bu bölüm, kursumuza kayıt yaptıracak çocukların velileri için hazırlandı. Ders seçimi, program ve ücret bilgilerini inceleyebilir; ön kayıt formunda iletişim bilgilerinizi paylaşabilirsiniz.</p>
-          </div>
-          <div class="parent-points">
-            <div><span>01</span><p><strong>Bilgilendirme</strong><small>Dersler ve program hakkında açık bilgi.</small></p></div>
-            <div><span>02</span><p><strong>İletişim</strong><small>Ön kayıt sırasında veli telefon numarası alınır.</small></p></div>
-            <div><span>03</span><p><strong>Takip</strong><small>Çocuğunuzun eğitim süreciyle ilgili iletişim.</small></p></div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <!-- ANA SAYFA -->
+        <section class="hero" id="anasayfa">
+            <div class="hero-copy">
+                <p class="eyebrow">HER YAŞTA, HER NOTADA</p>
 
-    <section class="teachers section" id="ogretmenler">
-      <div class="section-top">
-        <div><p class="eyebrow">EĞİTMEN KADROMUZ</p><h2>Her notada rehberiniz.</h2></div>
-        <p class="section-description">Deneyimlerini ve müzik sevgilerini çocuklarla paylaşan eğitmenlerimiz.</p>
-      </div>
-      <div class="teacher-grid">
-        <article class="teacher-card">
-          <div class="teacher-avatar avatar-piano">
-            <img src="https://randomuser.me" alt="Piyano öğretmeni Zeynep Arıcı">
-          </div>
-          <div>
-            <span class="teacher-instrument">PİYANO</span>
-            <h3>Zeynep Arıcı</h3>
-            <p>15 yıl deneyim</p>
-          </div>
-        </article>
+                <h1>Müziğin ritmini<br><em>birlikte</em> keşfedelim.</h1>
 
-        <article class="teacher-card">
-          <div class="teacher-avatar avatar-guitar">
-            <img src="https://randomuser.me" alt="Gitar öğretmeni Can Polat">
-          </div>
-          <div>
-            <span class="teacher-instrument">GİTAR</span>
-            <h3>Can Polat</h3>
-            <p>Konservatuvar mezunu</p>
-          </div>
-        </article>
+                <p class="hero-text">
+                    7–14 yaş arası çocukların müzikle tanıştığı,
+                    enstrüman becerilerini geliştirdiği keyifli
+                    bir öğrenme ortamı.
+                </p>
 
-        <article class="teacher-card">
-          <div class="teacher-avatar avatar-baglama">
-            <img src="https://randomuser.me" alt="Bağlama öğretmeni Hasan Er">
-          </div>
-          <div>
-            <span class="teacher-instrument">BAĞLAMA</span>
-            <h3>Hasan Er</h3>
-            <p>THM sanatçısı</p>
-          </div>
-        </article>
-      </div>
-    </section>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#kayit">
+                        Kursa başvur ↗
+                    </a>
 
-    <section class="pricing section" id="ucretler">
-      <div class="section-top">
-        <div><p class="eyebrow">DERS ÜCRETLERİ</p><h2>Planını seç, başla.</h2></div>
-      </div>
-      <div class="price-grid">
-        <article class="price-card"><p class="price-label">BİREYSEL DERS</p><h3>2.400 TL</h3><p class="price-detail">Aylık · 4 ders · 45 dakika</p><a href="#kayit">Başvuru yap <span aria-hidden="true">↗</span></a></article>
-        <article class="price-card price-featured"><p class="price-label">GRUP DERSİ</p><h3>1.400 TL</h3><p class="price-detail">Aylık · 4 kişilik grup</p><a href="#kayit">Başvuru yap <span aria-hidden="true">↗</span></a></article>
-      </div>
-    </section>
+                    <a class="text-link" href="#egitimler">
+                        Eğitimleri keşfet
+                    </a>
+                </div>
 
-    <section class="registration section" id="kayit">
-      <div class="registration-copy">
-        <p class="eyebrow">ÇOCUĞUNUZ İÇİN İLK ADIM</p>
-        <h2>Müzik yolculuğun<br>burada başlasın.</h2>
-        <p>Çocuğunuzun bilgilerini ve tercih ettiği enstrümanı girin. İletişim için veli telefon numarası gereklidir.</p>
-        <div class="registration-note">♪ &nbsp; Bir enstrüman, yeni bir hikâye.</div>
-      </div>
-      <form class="register-form" id="registrationForm">
-        <div class="form-heading"><h3>Ön kayıt formu</h3><p>Yıldızlı alanlar zorunludur.</p></div>
-        <label for="studentName">Öğrencinin adı soyadı *</label>
-        <input id="studentName" name="studentName" type="text" placeholder="Adınız ve soyadınız" required>
-        <div class="form-row">
-          <div><label for="age">Yaş *</label><input id="age" name="age" type="number" min="1" max="99" placeholder="Yaş" required></div>
-          <div><label for="instrument">Enstrüman *</label><select id="instrument" name="instrument" required><option value="">Seçiniz</option><option>Piyano</option><option>Gitar</option><option>Bağlama</option></select></div>
-        </div>
-        <label for="phone">Velinin telefon numarası *</label>
-        <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="05XX XXX XX XX" required>
-        <label for="lessonType">Ders tercihi</label>
-        <select id="lessonType" name="lessonType"><option>Bireysel ders</option><option>Grup dersi</option></select>
-        <button class="button button-primary form-submit" type="submit">Ön kayıt talebi gönder <span aria-hidden="true">↗</span></button>
-        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-  </main>
+                <div class="hero-note">
+                    <span class="note-dot"></span>
+                    Çocuklar ve veliler için müzik eğitimi
+                </div>
+            </div>
 
-  <footer class="footer">
-    <a class="brand footer-brand" href="#anasayfa"><span class="brand-mark" aria-hidden="true">♪</span><span>NOTA <small>MÜZİK KURSU</small></span></a>
-    <p>Müziğin ritmini birlikte keşfedelim.</p>
-    <a href="#anasayfa">Yukarı dön ↑</a>
-    <small>© 2026 Nota Müzik Kursu · Öğrenci projesi taslağı</small>
-  </footer>
-  <script src="script.js"></script>
+            <div class="hero-art">
+                <div class="sun-disc"></div>
+
+                <div class="music-card card-one">
+                    <span>♫</span>
+                    <small>RİTİM</small>
+                </div>
+
+                <div class="music-card card-two">
+                    <span>♪</span>
+                    <small>MELODİ</small>
+                </div>
+
+                <div class="hero-caption">
+                    Her nota<br>bir başlangıç.
+                </div>
+            </div>
+        </section>
+
+        <!-- HAKKIMIZDA -->
+        <section class="intro section" id="hakkimizda">
+            <div class="section-heading">
+                <p class="eyebrow">NOTA'YI TANIYIN</p>
+                <h2>Müziğe yer açın.</h2>
+            </div>
+
+            <div class="intro-copy">
+                <p>
+                    Nota Müzik Kursu; 7–14 yaş arası çocuklara
+                    gitar, piyano ve bağlama dersleri sunan
+                    bir eğitim ortamıdır.
+                </p>
+
+                <p>
+                    Amacımız, çocukların müziği keşfederken
+                    ilgi alanlarını geliştirmelerine ve
+                    destekleyici bir ortamda öğrenmelerine
+                    yardımcı olmaktır.
+                </p>
+
+                <div class="director">
+                    <span class="director-icon">♬</span>
+                    <span>
+                        <strong>Zeynep Arıcı</strong>
+                        <small>Kurs müdürü ve piyano öğretmeni</small>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ÇOCUKLAR VE VELİLER -->
+        <section class="courses section" id="egitimler">
+            <div class="section-top">
+                <div>
+                    <p class="eyebrow">PROGRAM VE BİLGİLENDİRME</p>
+                    <h2>Size özel içerikleri keşfedin.</h2>
+                </div>
+
+                <div class="tab-buttons">
+                    <button type="button" class="tab-btn active"
+                        data-target="tab-cocuklar">
+                        Çocuklar İçin (7–14 Yaş)
+                    </button>
+
+                    <button type="button" class="tab-btn"
+                        data-target="tab-veliler">
+                        Veliler İçin
+                    </button>
+                </div>
+            </div>
+
+            <div class="tab-panel active" id="tab-cocuklar">
+                <div class="course-grid">
+                    <article class="course-card">
+                        <div class="course-icon">✦</div>
+                        <p class="course-tag">7–14 YAŞ</p>
+
+                        <h3>Çocuklar için<br>müzik atölyesi</h3>
+
+                        <p>
+                            Renkli, eğlenceli ve keşif odaklı
+                            derslerle çocuklar piyano, gitar
+                            veya bağlama öğrenebilir.
+                        </p>
+
+                        <a href="#kayit">Çocuk programına başvur ↗</a>
+                        <div class="course-decoration">♫</div>
+                    </article>
+                </div>
+
+                <div class="instrument-strip">
+                    <span>PİYANO</span>
+                    <i></i>
+                    <span>GİTAR</span>
+                    <i></i>
+                    <span>BAĞLAMA</span>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="tab-veliler">
+                <div class="parents">
+                    <div class="parents-copy">
+                        <p class="eyebrow">VELİLERİMİZ İÇİN</p>
+
+                        <h3>
+                            Çocuğunuzun müzik yolculuğunda
+                            yanınızdayız.
+                        </h3>
+
+                        <p>
+                            Bu bölüm, kursumuza kayıt yaptıracak
+                            çocukların velileri için hazırlandı.
+                            Ders seçimi, program ve ücret
+                            bilgilerini inceleyebilirsiniz.
+                        </p>
+                    </div>
+
+                    <div class="parent-points">
+                        <div>
+                            <span>01</span>
+                            <p>
+                                <strong>Bilgilendirme</strong>
+                                <small>Dersler ve program hakkında bilgi.</small>
+                            </p>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <p>
+                                <strong>İletişim</strong>
+                                <small>Ön kayıt sırasında veli iletişim bilgileri.</small>
+                            </p>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <p>
+                                <strong>Takip</strong>
+                                <small>Eğitim süreci hakkında bilgilendirme.</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ÖĞRETMENLER -->
+        <section class="teachers section" id="ogretmenler">
+            <div class="section-top">
+                <div>
+                    <p class="eyebrow">EĞİTMEN KADROMUZ</p>
+                    <h2>Her notada rehberiniz.</h2>
+                </div>
+
+                <p class="section-description">
+                    Deneyimlerini ve müzik sevgilerini
+                    çocuklarla paylaşan eğitmenlerimiz.
+                </p>
+            </div>
+
+            <div class="teacher-grid">
+                <article class="teacher-card">
+                    <div class="teacher-avatar">
+                        <span>ZA</span>
+                    </div>
+                    <div>
+                        <span class="teacher-instrument">PİYANO</span>
+                        <h3>Zeynep Arıcı</h3>
+                        <p>15 yıl deneyim</p>
+                    </div>
+                </article>
+
+                <article class="teacher-card">
+                    <div class="teacher-avatar">
+                        <span>CP</span>
+                    </div>
+                    <div>
+                        <span class="teacher-instrument">GİTAR</span>
+                        <h3>Can Polat</h3>
+                        <p>Konservatuvar mezunu</p>
+                    </div>
+                </article>
+
+                <article class="teacher-card">
+                    <div class="teacher-avatar">
+                        <span>HE</span>
+                    </div>
+                    <div>
+                        <span class="teacher-instrument">BAĞLAMA</span>
+                        <h3>Hasan Er</h3>
+                        <p>THM sanatçısı</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ÜCRETLER -->
+        <section class="pricing section" id="ucretler">
+            <div class="section-top">
+                <div>
+                    <p class="eyebrow">DERS ÜCRETLERİ</p>
+                    <h2>Planını seç, başla.</h2>
+                </div>
+            </div>
+
+            <div class="price-grid">
+                <article class="price-card">
+                    <p class="price-label">BİREYSEL DERS</p>
+                    <h3>2.400 TL</h3>
+                    <p class="price-detail">Aylık · 4 ders · 45 dakika</p>
+                    <a href="#kayit">Başvuru yap ↗</a>
+                </article>
+
+                <article class="price-card price-featured">
+                    <p class="price-label">GRUP DERSİ</p>
+                    <h3>1.400 TL</h3>
+                    <p class="price-detail">Aylık · 4 kişilik grup</p>
+                    <a href="#kayit">Başvuru yap ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- DERS PROGRAMI -->
+        <section class="section extra-section" id="program">
+            <div class="section-heading">
+                <p class="eyebrow">HAFTALIK PLAN</p>
+                <h2>Ders Programımız</h2>
+                <p>Örnek haftalık ders programımızı inceleyebilirsiniz.</p>
+            </div>
+
+            <div class="schedule-grid">
+                <article class="schedule-card">
+                    <span>PİYANO</span>
+                    <h3>Salı</h3>
+                    <p>16.00 – 17.00</p>
+                </article>
+
+                <article class="schedule-card">
+                    <span>GİTAR</span>
+                    <h3>Çarşamba</h3>
+                    <p>15.00 – 16.00</p>
+                </article>
+
+                <article class="schedule-card">
+                    <span>BAĞLAMA</span>
+                    <h3>Cumartesi</h3>
+                    <p>13.00 – 14.00</p>
+                </article>
+            </div>
+
+            <p class="schedule-note">
+                Not: Gün ve saatler örnek amaçlıdır.
+            </p>
+        </section>
+
+        <!-- ÖĞRENCİ GELİŞİMİ -->
+        <section class="section extra-section activities" id="etkinlikler">
+            <div class="section-heading">
+                <p class="eyebrow">MÜZİKLE GELİŞİM</p>
+                <h2>Öğrenme Yolculuğumuz</h2>
+                <p>Çocukların müzik eğitimindeki gelişim aşamaları.</p>
+            </div>
+
+            <div class="schedule-grid">
+                <article class="schedule-card">
+                    <span>01</span>
+                    <h3>Müziği Tanıma</h3>
+                    <p>Ritimleri, sesleri ve enstrümanları keşfetme.</p>
+                </article>
+
+                <article class="schedule-card">
+                    <span>02</span>
+                    <h3>İlk Adımlar</h3>
+                    <p>Temel müzik bilgilerini ve enstrüman kullanımını öğrenme.</p>
+                </article>
+
+                <article class="schedule-card">
+                    <span>03</span>
+                    <h3>Birlikte Üretme</h3>
+                    <p>Grup çalışmaları ve müzikal etkinliklere katılma.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SIK SORULAN SORULAR -->
+        <section class="section extra-section" id="sss">
+            <div class="section-heading">
+                <p class="eyebrow">MERAK EDİLENLER</p>
+                <h2>Sık Sorulan Sorular</h2>
+            </div>
+
+            <div class="faq-list">
+                <details>
+                    <summary>Daha önce müzik eğitimi almış olmak gerekiyor mu?</summary>
+                    <p>Hayır. Başlangıç seviyesindeki öğrenciler de eğitimlere katılabilir.</p>
+                </details>
+
+                <details>
+                    <summary>Hangi enstrümanların eğitimi veriliyor?</summary>
+                    <p>Piyano, gitar ve bağlama eğitimleri sunulmaktadır.</p>
+                </details>
+
+                <details>
+                    <summary>Bireysel ve grup dersleri var mı?</summary>
+                    <p>Bireysel ve grup dersi seçenekleri bulunmaktadır.</p>
+                </details>
+
+                <details>
+                    <summary>Nasıl ön kayıt oluşturabilirim?</summary>
+                    <p>Sayfamızdaki ön kayıt formunu doldurarak talebinizi iletebilirsiniz.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- İLETİŞİM -->
+        <section class="section extra-section contact-section" id="iletisim">
+            <div>
+                <p class="eyebrow">BİZE ULAŞIN</p>
+
+                <h2>Müzik yolculuğuna birlikte başlayalım.</h2>
+
+                <p>
+                    Eğitimlerimiz hakkında bilgi almak ve
+                    ön kayıt talebinde bulunmak için
+                    formumuzu kullanabilirsiniz.
+                </p>
+
+                <a href="#kayit" class="button button-primary">
+                    Ön Kayıt Formuna Git ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- ÖN KAYIT -->
+        <section class="registration section" id="kayit">
+            <div class="registration-copy">
+                <p class="eyebrow">ÇOCUĞUNUZ İÇİN İLK ADIM</p>
+
+                <h2>Müzik yolculuğun<br>burada başlasın.</h2>
+
+                <p>
+                    Çocuğunuzun bilgilerini ve tercih ettiği
+                    enstrümanı girin. İletişim için veli
+                    telefon numarası gereklidir.
+                </p>
+
+                <div class="registration-note">
+                    ♪ Bir enstrüman, yeni bir hikâye.
+                </div>
+            </div>
+
+            <form class="register-form" id="registrationForm">
+                <div class="form-heading">
+                    <h3>Ön kayıt formu</h3>
+                    <p>Yıldızlı alanlar zorunludur.</p>
+                </div>
+
+                <label for="studentName">Öğrencinin adı soyadı *</label>
+                <input id="studentName" name="studentName"
+                    type="text" placeholder="Adınız ve soyadınız" required>
+
+                <div class="form-row">
+                    <div>
+                        <label for="age">Yaş *</label>
+                        <input id="age" name="age" type="number"
+                            min="1" max="99" placeholder="Yaş" required>
+                    </div>
+
+                    <div>
+                        <label for="instrument">Enstrüman *</label>
+                        <select id="instrument" name="instrument" required>
+                            <option value="">Seçiniz</option>
+                            <option>Piyano</option>
+                            <option>Gitar</option>
+                            <option>Bağlama</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label for="phone">Velinin telefon numarası *</label>
+                <input id="phone" name="phone" type="tel"
+                    placeholder="05XX XXX XX XX" required>
+
+                <label for="lessonType">Ders tercihi</label>
+                <select id="lessonType" name="lessonType">
+                    <option>Bireysel ders</option>
+                    <option>Grup dersi</option>
+                </select>
+
+                <button class="button button-primary form-submit" type="submit">
+                    Ön kayıt talebi gönder ↗
+                </button>
+
+                <p class="form-message" id="formMessage"
+                    role="status" aria-live="polite"></p>
+
+                <p class="form-disclaimer">
+                    Bu form demo amaçlıdır. Bilgiler kaydedilmez.
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer class="footer">
+        <a class="brand footer-brand" href="#anasayfa">
+            <span class="brand-mark">♪</span>
+            <span>NOTA <small>MÜZİK KURSU</small></span>
+        </a>
+
+        <p>Müziğin ritmini birlikte keşfedelim.</p>
+
+        <a href="#anasayfa">Yukarı dön ↑</a>
+
+        <small>© 2026 Nota Müzik Kursu · Öğrenci projesi taslağı</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
