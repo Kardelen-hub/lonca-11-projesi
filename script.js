@@ -1,56 +1,73 @@
+// MOBİL MENÜ
 
 const menuToggle = document.querySelector("#menuToggle");
 const navLinks = document.querySelector("#mainNav");
 
 if (menuToggle && navLinks) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", isOpen);
-  });
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
 }
 
+// MENÜ LİNKİNE TIKLANDIĞINDA MENÜYÜ KAPAT
 
 document.querySelectorAll("#mainNav a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks?.classList.remove("open");
-    menuToggle?.setAttribute("aria-expanded", "false");
-  });
+    link.addEventListener("click", () => {
+        navLinks?.classList.remove("open");
+        menuToggle?.setAttribute("aria-expanded", "false");
+    });
 });
 
+// ÇOCUKLAR VE VELİLER SEKME SİSTEMİ
 
 const tabButtons = document.querySelectorAll(".tab-btn");
 const tabPanels = document.querySelectorAll(".tab-panel");
 
-tabButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    tabButtons.forEach((b) => {
-      b.classList.remove("active");
-      b.setAttribute("aria-selected", "false");
-    });
-    tabPanels.forEach((p) => p.classList.remove("active"));
+tabButtons.forEach((button) => {
+    button.addEventListener("click", () => {
 
-    btn.classList.add("active");
-    btn.setAttribute("aria-selected", "true");
-    const targetPanel = document.getElementById(btn.dataset.target);
-    if (targetPanel) {
-      targetPanel.classList.add("active");
-    }
-  });
+        tabButtons.forEach((btn) => {
+            btn.classList.remove("active");
+        });
+
+        tabPanels.forEach((panel) => {
+            panel.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const targetPanel = document.getElementById(
+            button.dataset.target
+        );
+
+        if (targetPanel) {
+            targetPanel.classList.add("active");
+        }
+    });
 });
 
+// ÖN KAYIT FORMU
 
 const registrationForm = document.querySelector("#registrationForm");
 const formMessage = document.querySelector("#formMessage");
 
 if (registrationForm) {
-  registrationForm.addEventListener("submit", (event) => {
-    event.preventDefault();
 
-    if (formMessage) {
-      formMessage.textContent =
-        "Başvurunuz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.";
-    }
+    registrationForm.addEventListener("submit", (event) => {
+        event.preventDefault();
 
-    registrationForm.reset();
-  });
+        if (!registrationForm.checkValidity()) {
+            registrationForm.reportValidity();
+            return;
+        }
+
+        if (formMessage) {
+            formMessage.textContent =
+                "Form kontrolü tamamlandı. Bu demo sürümünde bilgiler kaydedilmez.";
+        }
+
+        registrationForm.reset();
+    });
 }
